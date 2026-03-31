@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "title": "WhatsApp",
+    "companyName": "Meta",
+    "image": "/assets/demo-app (1).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 23,
+    "reviews": 2878,
+    "ratingAvg": 4.4,
+    "downloads": 498248,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 460
+      },
+      {
+        "name": "2 star",
+        "count": 458
+      },
+      {
+        "name": "3 star",
+        "count": 803
+      },
+      {
+        "name": "4 star",
+        "count": 1887
+      },
+      {
+        "name": "5 star",
+        "count": 4763
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Facebook",
+    "companyName": "Meta",
+    "image": "/assets/demo-app (2).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 102,
+    "reviews": 4612,
+    "ratingAvg": 4.1,
+    "downloads": 806723,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 466
+      },
+      {
+        "name": "2 star",
+        "count": 391
+      },
+      {
+        "name": "3 star",
+        "count": 731
+      },
+      {
+        "name": "4 star",
+        "count": 2183
+      },
+      {
+        "name": "5 star",
+        "count": 4480
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Instagram",
+    "companyName": "Meta",
+    "image": "/assets/demo-app (3).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 75,
+    "reviews": 10010,
+    "ratingAvg": 3.2,
+    "downloads": 156505,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 55
+      },
+      {
+        "name": "2 star",
+        "count": 375
+      },
+      {
+        "name": "3 star",
+        "count": 844
+      },
+      {
+        "name": "4 star",
+        "count": 2255
+      },
+      {
+        "name": "5 star",
+        "count": 4619
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "TikTok",
+    "companyName": "TikTok Pte",
+    "image": "/assets/demo-app (4).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 68,
+    "reviews": 7142,
+    "ratingAvg": 4.7,
+    "downloads": 749795,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 461
+      },
+      {
+        "name": "2 star",
+        "count": 426
+      },
+      {
+        "name": "3 star",
+        "count": 903
+      },
+      {
+        "name": "4 star",
+        "count": 2020
+      },
+      {
+        "name": "5 star",
+        "count": 4224
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "image": "/assets/demo-app (5).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 58,
+    "reviews": 9679,
+    "ratingAvg": 3.8,
+    "downloads": 311862,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 213
+      },
+      {
+        "name": "2 star",
+        "count": 52
+      },
+      {
+        "name": "3 star",
+        "count": 145
+      },
+      {
+        "name": "4 star",
+        "count": 853
+      },
+      {
+        "name": "5 star",
+        "count": 4879
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Telegram",
+    "companyName": "Telegram",
+    "image": "/assets/demo-app (6).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 51,
+    "reviews": 7877,
+    "ratingAvg": 4.9,
+    "downloads": 1045531,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 385
+      },
+      {
+        "name": "2 star",
+        "count": 286
+      },
+      {
+        "name": "3 star",
+        "count": 18
+      },
+      {
+        "name": "4 star",
+        "count": 200
+      },
+      {
+        "name": "5 star",
+        "count": 1065
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "image": "/assets/demo-app (1).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 59,
+    "reviews": 2055,
+    "ratingAvg": 3.1,
+    "downloads": 493381,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 179
+      },
+      {
+        "name": "2 star",
+        "count": 291
+      },
+      {
+        "name": "3 star",
+        "count": 582
+      },
+      {
+        "name": "4 star",
+        "count": 2284
+      },
+      {
+        "name": "5 star",
+        "count": 2722
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Netflix",
+    "companyName": "Netflix Inc",
+    "image": "/assets/demo-app (2).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 95,
+    "reviews": 9325,
+    "ratingAvg": 3.2,
+    "downloads": 999366,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 9
+      },
+      {
+        "name": "2 star",
+        "count": 181
+      },
+      {
+        "name": "3 star",
+        "count": 989
+      },
+      {
+        "name": "4 star",
+        "count": 1879
+      },
+      {
+        "name": "5 star",
+        "count": 2836
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Twitter",
+    "companyName": "X Corp",
+    "image": "/assets/demo-app (3).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 82,
+    "reviews": 5013,
+    "ratingAvg": 3.5,
+    "downloads": 787504,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 321
+      },
+      {
+        "name": "2 star",
+        "count": 93
+      },
+      {
+        "name": "3 star",
+        "count": 877
+      },
+      {
+        "name": "4 star",
+        "count": 602
+      },
+      {
+        "name": "5 star",
+        "count": 4825
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "LinkedIn",
+    "companyName": "Microsoft",
+    "image": "/assets/demo-app (4).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 74,
+    "reviews": 4235,
+    "ratingAvg": 3.9,
+    "downloads": 751014,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 274
+      },
+      {
+        "name": "2 star",
+        "count": 186
+      },
+      {
+        "name": "3 star",
+        "count": 532
+      },
+      {
+        "name": "4 star",
+        "count": 2920
+      },
+      {
+        "name": "5 star",
+        "count": 1677
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Pinterest",
+    "companyName": "Pinterest",
+    "image": "/assets/demo-app (5).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 59,
+    "reviews": 9251,
+    "ratingAvg": 4.6,
+    "downloads": 330390,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 94
+      },
+      {
+        "name": "2 star",
+        "count": 204
+      },
+      {
+        "name": "3 star",
+        "count": 519
+      },
+      {
+        "name": "4 star",
+        "count": 327
+      },
+      {
+        "name": "5 star",
+        "count": 2304
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Reddit",
+    "companyName": "Reddit Inc",
+    "image": "/assets/demo-app (6).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 33,
+    "reviews": 6301,
+    "ratingAvg": 3.6,
+    "downloads": 295115,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 455
+      },
+      {
+        "name": "2 star",
+        "count": 80
+      },
+      {
+        "name": "3 star",
+        "count": 160
+      },
+      {
+        "name": "4 star",
+        "count": 1536
+      },
+      {
+        "name": "5 star",
+        "count": 893
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Discord",
+    "companyName": "Discord Inc",
+    "image": "/assets/demo-app (1).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 24,
+    "reviews": 5355,
+    "ratingAvg": 3.7,
+    "downloads": 529274,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 334
+      },
+      {
+        "name": "2 star",
+        "count": 121
+      },
+      {
+        "name": "3 star",
+        "count": 967
+      },
+      {
+        "name": "4 star",
+        "count": 2080
+      },
+      {
+        "name": "5 star",
+        "count": 3158
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Twitch",
+    "companyName": "Twitch Interactive",
+    "image": "/assets/demo-app (2).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 17,
+    "reviews": 7788,
+    "ratingAvg": 3.8,
+    "downloads": 876404,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 249
+      },
+      {
+        "name": "2 star",
+        "count": 245
+      },
+      {
+        "name": "3 star",
+        "count": 738
+      },
+      {
+        "name": "4 star",
+        "count": 2151
+      },
+      {
+        "name": "5 star",
+        "count": 422
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Zoom",
+    "companyName": "Zoom Video",
+    "image": "/assets/demo-app (3).webp",
+    "description": "This is a great app for your daily needs. It has been downloaded millions of times and is loved by users worldwide. Download now to enjoy its amazing features!",
+    "size": 109,
+    "reviews": 5820,
+    "ratingAvg": 3.7,
+    "downloads": 904467,
+    "ratings": [
+      {
+        "name": "1 star",
+        "count": 373
+      },
+      {
+        "name": "2 star",
+        "count": 321
+      },
+      {
+        "name": "3 star",
+        "count": 160
+      },
+      {
+        "name": "4 star",
+        "count": 1783
+      },
+      {
+        "name": "5 star",
+        "count": 2121
+      }
+    ]
+  }
+]
