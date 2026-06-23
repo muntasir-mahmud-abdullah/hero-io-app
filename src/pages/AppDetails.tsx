@@ -11,11 +11,13 @@ const formatNumber = (num: number) => {
 
 const AppDetails = () => {
   const { id } = useParams<{ id: string }>();
-  const app = appsData.find(a => a.id === Number(id));
   const { installApp, uninstallApp, isInstalled } = useInstallApp();
 
+  const numericId = Number(id);
+  const app = !id || Number.isNaN(numericId) ? undefined : appsData.find(a => a.id === numericId);
+
   if (!app) {
-    return <Navigate to="/error" />;
+    return <Navigate to="/not-found" replace />;
   }
 
   const installed = isInstalled(app.id);
