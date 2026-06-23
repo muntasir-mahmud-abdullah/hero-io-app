@@ -2,12 +2,7 @@ import { useParams, Navigate } from 'react-router-dom';
 import appsData from '../data/apps.json';
 import { useInstallApp } from '../hooks/useInstallApp';
 import { FaStar, FaDownload, FaDatabase, FaCommentAlt, FaCheckCircle, FaExclamationCircle } from 'react-icons/fa';
-
-const formatNumber = (num: number) => {
-  if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
-  if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
-  return num;
-};
+import { formatNumber } from '../utils/formatNumber';
 
 const AppDetails = () => {
   const { id } = useParams<{ id: string }>();
