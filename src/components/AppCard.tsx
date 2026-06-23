@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FaDownload, FaStar } from 'react-icons/fa';
+import { formatNumber } from '../utils/formatNumber';
 
 interface AppCardProps {
   app: {
@@ -11,12 +12,6 @@ interface AppCardProps {
     companyName: string;
   };
 }
-
-const formatNumber = (num: number) => {
-  if (num >= 1000000) return (num / 1000000).toFixed(1) + 'M';
-  if (num >= 1000) return (num / 1000).toFixed(1) + 'K';
-  return num;
-};
 
 const AppCard = ({ app }: AppCardProps) => {
   return (

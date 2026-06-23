@@ -4,7 +4,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import { Suspense, lazy } from 'react';
 import Footer from './components/Footer';
 import Header from './components/Header';
-import LoadingSpinner from './components/LoadingSpinner';
+import Loader from './components/Loader';
 
 const Home = lazy(() => import('./pages/Home'));
 const AllApps = lazy(() => import('./pages/AllApps'));
@@ -17,7 +17,7 @@ function Layout() {
     <div className="flex flex-col min-h-screen">
       <Header />
       <main className="flex-grow">
-        <Suspense fallback={<LoadingSpinner />}>
+        <Suspense fallback={<Loader fullPage message="Loading Application..." />}>
           <Outlet />
         </Suspense>
       </main>

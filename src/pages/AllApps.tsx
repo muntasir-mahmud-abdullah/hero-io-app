@@ -1,5 +1,6 @@
 import { useState, useMemo } from 'react';
-import AppCard from '../components/AppCard';
+import AppGrid from '../components/AppGrid';
+import EmptyState from '../components/EmptyState';
 import appsData from '../data/apps.json';
 import { FaSearch, FaSortAmountDown } from 'react-icons/fa';
 
@@ -76,16 +77,12 @@ const AllApps = () => {
       </div>
 
       {filteredAndSortedApps.length === 0 ? (
-        <div className="text-center py-20 bg-gray-50 rounded-2xl border border-gray-100">
-          <h2 className="text-2xl font-semibold text-gray-700 mb-2">No apps found</h2>
-          <p className="text-gray-500">Try adjusting your search criteria</p>
-        </div>
+        <EmptyState
+          title="No apps found"
+          description="Try adjusting your search criteria"
+        />
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {filteredAndSortedApps.map((app) => (
-            <AppCard key={app.id} app={app} />
-          ))}
-        </div>
+        <AppGrid apps={filteredAndSortedApps} />
       )}
     </div>
   );
