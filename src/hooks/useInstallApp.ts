@@ -1,19 +1,24 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { toast } from 'react-toastify';
 
-export const useInstallApp = () => {
-  const [installedApps, setInstalledApps] = useState<number[]>([]);
-
-  useEffect(() => {
-    const stored = localStorage.getItem('installedApps');
-    if (stored) {
-      try {
-        setInstalledApps(JSON.parse(stored));
-      } catch (e) {
-        console.error('Failed to parse installed apps from local storage');
-      }
+function loadInstalledApps(): number[] {
+  const stored = localStorage.getItem('installedApps');
+  if (!stored) return [];
+  try {
+    const parsed = JSON.parse(stored);
+    if (Array.isArray(parsed) && parsed.every(item => typeof item === 'number')) {
+      return parsed;
     }
-  }, []);
+    localStorage.removeItem('installedApps');
+    return [];
+  } catch {
+    localStorage.removeItem('installedApps');
+    return [];
+  }
+}
+
+export const useInstallApp = () => {
+  const [installedApps, setInstalledApps] = useState<number[]>(loadInstalledApps);
 
   const installApp = (appId: number) => {
     if (installedApps.includes(appId)) {
