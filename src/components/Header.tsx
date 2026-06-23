@@ -1,5 +1,6 @@
 import { NavLink, Link } from 'react-router-dom';
 import { FaGithub } from 'react-icons/fa';
+import { getNavLinkClass } from '../utils/navLinkClass';
 
 const Header = () => {
   return (
@@ -11,30 +12,9 @@ const Header = () => {
         </Link>
         
         <nav className="hidden md:flex space-x-8">
-          <NavLink 
-            to="/" 
-            className={({isActive}) => 
-              `text-gray-600 hover:text-primary px-3 py-2 rounded-md font-medium transition-colors ${isActive ? 'text-primary border-b-2 border-primary' : ''}`
-            }
-          >
-            Home
-          </NavLink>
-          <NavLink 
-            to="/apps" 
-            className={({isActive}) => 
-              `text-gray-600 hover:text-primary px-3 py-2 rounded-md font-medium transition-colors ${isActive ? 'text-primary border-b-2 border-primary' : ''}`
-            }
-          >
-            Apps
-          </NavLink>
-          <NavLink 
-            to="/installation" 
-            className={({isActive}) => 
-              `text-gray-600 hover:text-primary px-3 py-2 rounded-md font-medium transition-colors ${isActive ? 'text-primary border-b-2 border-primary' : ''}`
-            }
-          >
-            Installation
-          </NavLink>
+          <NavLink to="/" className={getNavLinkClass}>Home</NavLink>
+          <NavLink to="/apps" className={getNavLinkClass}>Apps</NavLink>
+          <NavLink to="/installation" className={getNavLinkClass}>Installation</NavLink>
         </nav>
 
         <div>

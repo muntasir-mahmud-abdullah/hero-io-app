@@ -2,6 +2,7 @@ import appsData from '../data/apps.json';
 import { useInstallApp } from '../hooks/useInstallApp';
 import { Link } from 'react-router-dom';
 import { FaTrash, FaCheckCircle } from 'react-icons/fa';
+import EmptyState from '../components/EmptyState';
 
 const MyInstallations = () => {
   const { installedApps, uninstallApp } = useInstallApp();
@@ -21,16 +22,18 @@ const MyInstallations = () => {
       </div>
 
       {myApps.length === 0 ? (
-        <div className="text-center py-20 bg-gray-50 rounded-3xl border border-gray-100 shadow-sm">
-          <h2 className="text-2xl font-semibold text-gray-700 mb-4">No apps installed yet</h2>
-          <p className="text-gray-500 mb-8 max-w-md mx-auto">Discover and install your favorite apps from our collection. They will magically appear here!</p>
-          <Link 
-            to="/apps" 
-            className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl transition-all shadow-md hover:shadow-lg inline-block"
-          >
-            Browse Apps
-          </Link>
-        </div>
+        <EmptyState
+          title="No apps installed yet"
+          description="Discover and install your favorite apps from our collection. They will magically appear here!"
+          action={
+            <Link 
+              to="/apps" 
+              className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl transition-all shadow-md hover:shadow-lg inline-block"
+            >
+              Browse Apps
+            </Link>
+          }
+        />
       ) : (
         <div className="flex flex-col gap-4">
           {myApps.map(app => (

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { FaApple, FaGooglePlay, FaMobileAlt, FaStar, FaUsers } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
-import AppCard from '../components/AppCard';
+import AppGrid from '../components/AppGrid';
 import Loader from '../components/Loader';
 import appsData from '../data/apps.json';
 
@@ -95,11 +95,7 @@ const Home = () => {
           </Link>
         </div>
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {apps.map(app => (
-            <AppCard key={app.id} app={app} />
-          ))}
-        </div>
+        <AppGrid apps={apps} />
         
         <div className="mt-8 text-center sm:hidden">
           <Link to="/apps" className="inline-block bg-white text-primary font-medium px-8 py-3 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors w-full">
